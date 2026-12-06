@@ -78,7 +78,7 @@ Redirect URLs:
 
 ## Vercelデプロイ
 
-VercelでGitHubリポジトリ `yuumaokamori015710-droid/museion-gate-mvp` をImportします。
+VercelでGitHubリポジトリ `Sapiense2026/museion-gate-mvp` をImportします。
 
 Environment Variablesに以下を設定してください。
 
